@@ -7,4 +7,5 @@ PATHの中身を１行ずつ表示します
 # originalalias
 alias alias lpw='ls -l;pwd;whoami'
 
-
+##じつは
+ここから編集できます
