@@ -14,3 +14,5 @@ alias alias lpw='ls -l;pwd;whoami'
 
 検索するコマンド
 find . -type d -name ".git"
+
+killコマンドでプロセスを止めた
