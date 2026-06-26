@@ -9,3 +9,8 @@ alias alias lpw='ls -l;pwd;whoami'
 
 ##じつは
 ここから編集できます
+
+今日もlinux
+
+検索するコマンド
+find . -type d -name ".git"
